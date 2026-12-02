@@ -20,3 +20,7 @@ Créer et publier mon portfolio professionnel.
 ## Statut du projet
 
 En cours de construction.
+
+## Mon environnement
+
+Je travaille sur Windows avec GitHub Desktop.
